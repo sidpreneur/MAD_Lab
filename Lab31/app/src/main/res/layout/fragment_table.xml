@@ -1,0 +1,12 @@
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:stretchColumns="1"> <TableRow>
+    <TextView android:text="Character" android:textStyle="bold" />
+    <TextView android:text="Domain Expansion" android:textStyle="bold" />
+</TableRow>
+    <TableRow>
+        <TextView android:text="Gojo" />
+        <TextView android:text="Unlimited Void" />
+    </TableRow>
+</TableLayout>
